@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💓 CardioPulse™ Diagnostic Workstation | ECG Intelligence Platform
+# 💓 CardioPulse Diagnostic Workstation | ECG Intelligence Platform
 
 **An enterprise-grade, clinical AI diagnostic workstation and automated machine learning pipeline for 12-lead electrocardiogram arrhythmia classification and risk stratification.**
 
